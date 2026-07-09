@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #EFF6FF
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    background-color: #FFFFFF;
+    width: 1100px;
+}
+
+.right-column{
+    padding: 4rem ;
+}
+
+.fon{
+    display: block;
+    width: 600px;
+    
+}
+
+.imgcontainer{
+    position: relative;
+    display: inline-block;
+}
+
+.logo{
+    position: absolute;
+    top: 20px;   
+    left: 20px;    
+    width: 80px;    
+    height: auto; 
+}
+
+.title1{
+    font-size: 22px;
+    font-weight: 10px;
+    margin: 20px 0 0 0;
+}
+
+.title2{
+    font-size: 20px;
+    font-weight: 15px;  
+    margin: 45px 0 0 0;
+}
+
+
+.text{
+    font-size: 14px;
+    color: #7B8A92;
+    margin: 12px 0 35px 0;
+}
+
+.text2{
+    font-size: 12px;
+    color: #7B8A92;
+    margin: 10px 0 0 0;
+}
+
+.RegSocialMedia{
+    display: flex;
+    justify-content: space-between;
+    color: #EEEEEE;
+}
+
+.RegSocialMediaf{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    background-color: #05479c;
+    height: 30px;
+    width: 170px;
+    font-size: 11px;
+    font-weight: 100;
+    margin: 0 0 0 0;
+  
+    
+    
+}
+
+.RegSocialMedial{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    background-color: #0076B6   ;
+    width: 170px;
+    height: 30px;
+    font-size: 12px;
+    font-weight: 100;
+   
+}
+
+.RegSocialMediaImgf{
+    margin-right: 10px;
+    width: 20px;
+}
+
+.RegSocialMediaImgl{
+    margin-right: 10px;
+    width: 17px;
+}
+
+.line{
+    display: flex;
+    font-size: 10px;
+    justify-content: center;
+    margin: 30px;
+}
+
+.line1{
+    width: 100px;
+    height: 1px;
+    color: white;
+    margin: 7px 2px 0 2px; 
+             
+}
+
+.forma{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.email{
+  color: #7B8A92;
+  border: 1px solid gray;
+  padding: 8px;
+  width: 170px;
+  height: 42px;
+  font-size: 12px;
+  padding: 0 0 0 4px;
+  
+}
+
+input[type=email]{
+    height: 1rem;
+    border: none;
+    width: 140px;
+    margin-top: 7px;
+}
+
+input[type=tel]{
+    height: 1rem;
+    border: none;
+    width: 140px;
+    margin-top: 7px;
+}
+
+.forma label{
+    display: block;
+}
+
+.phone{
+  color: #7B8A92;
+  border: 1px solid #7B8A92;
+  padding: 8px;
+  width: 170px;
+  height: 42px;
+  font-size: 12px;
+  padding: 0 0 0 4px;
+}
+
+.radioWraper{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 20px 0 0 0;
+}
+
+.radio{
+    margin: 10px;
+}
+
+.tooltip{
+    position: relative;
+}
+
+.tooltip .bot{
+    position: absolute;
+    background-color: white;
+    color: #7B8A92;
+    width: 230px;
+    height: 65px;
+    padding: 7px;
+    box-shadow: 0 1px 4px black;
+    display: none;
+}
+
+.btn{
+    color: #7B8A92;
+}
+
+.tooltip:hover .bot{
+    display: block;
+    
+}
+
+
+.checkbox{
+    font-size: 12px;
+    margin-top: 70px;
+}
+
+.conditions{
+    color: rgb(79, 79, 250);
+}
+
+button{
+    width: 230px;
+    height: 40px;
+    color: white;
+    margin-top: 60px;
+}
+
+.TextCheckbox{
+    color: #7B8A92;
+}
+
+.CheckboxText{
+    color: #7B8A92;
+}
+
+
