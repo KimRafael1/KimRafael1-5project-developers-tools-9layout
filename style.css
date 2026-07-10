@@ -18,22 +18,33 @@ body{
     display: flex;
     justify-content: center;
     background-color: #FFFFFF;
-    width: 1100px;
+    width: 1100пшpx;
+    overflow: hidden;
 }
 
 .right-column{
     padding: 4rem ;
+    flex-grow: 1;
+}
+
+.left-column{
+    display: flex;
+    align-items: stretch;
 }
 
 .fon{
     display: block;
+    object-fit: cover;
+    height: 100%;
     width: 600px;
+    
     
 }
 
 .imgcontainer{
     position: relative;
-    display: inline-block;
+    display: block;
+    height: 100%;
 }
 
 .logo{
