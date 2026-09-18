@@ -18,7 +18,7 @@ body{
     display: flex;
     justify-content: center;
     background-color: #FFFFFF;
-    width: 1100пшpx;
+    width: 1100px;
     overflow: hidden;
 }
 
@@ -67,26 +67,20 @@ body{
     margin: 45px 0 0 0;
 }
 
-
+.text2,
 .text{
-    font-size: 14px;
-    color: #7B8A92;
-    margin: 12px 0 35px 0;
-}
-
-.text2{
     font-size: 12px;
     color: #7B8A92;
-    margin: 10px 0 0 0;
+    margin: 12px 0 0px 0;
 }
 
-.RegSocialMedia{
+.reg-social-media {
     display: flex;
     justify-content: space-between;
     color: #EEEEEE;
 }
 
-.RegSocialMediaf{
+.reg-social-facebook {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -94,15 +88,12 @@ body{
     background-color: #05479c;
     height: 30px;
     width: 170px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 100;
-    margin: 0 0 0 0;
-  
-    
-    
+    border: none;
 }
 
-.RegSocialMedial{
+.reg-social-linkedin {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -112,17 +103,13 @@ body{
     height: 30px;
     font-size: 12px;
     font-weight: 100;
-   
+    border: none    ;
 }
 
-.RegSocialMediaImgf{
+.linkedin-img,
+.facebook-img {
     margin-right: 10px;
     width: 20px;
-}
-
-.RegSocialMediaImgl{
-    margin-right: 10px;
-    width: 17px;
 }
 
 .line{
@@ -160,35 +147,25 @@ body{
 
 }
 
+#tel,
 #email{
-   outline: none;
-}
-
-#tel{
     outline: none;
 }
 
+
+.phone-input:has(input:focus),
 .email-input:has(input:focus){
     border-left: 2px solid #0076B6;
 }
 
-.phone-input:has(input:focus){
-    border-left: 2px solid #0076B6;
-}
 
-input[type=email]{
+
+input[type=tel],
+input[type=email] {
     height: 1rem;
     border: none;
     width: 140px;
     margin-top: 7px;
-}
-
-input[type=tel]{
-    height: 1rem;
-    border: none;
-    width: 140px;
-    margin-top: 7px;
-    
 }
 
 .forma label{
@@ -205,7 +182,7 @@ input[type=tel]{
   padding: 3px 0 0 4px;
 }
 
-.radioWraper{
+.radio-wrapper {
     display: flex;
     justify-content: space-between;
     font-size: 12px;
@@ -231,13 +208,26 @@ input[type=tel]{
     display: none;
 }
 
-.btn{
+.tooltip-text .bot {
+    position: absolute;
+    background-color: white;
     color: #7B8A92;
+    width: 230px;
+    height: 65px;
+    padding: 7px;
+    box-shadow: 0 1px 4px black;
+    display: none;
 }
 
-.tooltip:hover .bot{
+.tooltip-text:hover
+ .bot {
     display: block;
-    
+ }
+
+
+.tooltip:hover
+.bot {
+    display: block;
 }
 
 
@@ -257,11 +247,9 @@ button{
     margin-top: 60px;
 }
 
-.TextCheckbox{
-    color: #7B8A92;
-}
 
-.CheckboxText{
+
+.checkbox-text .btn {
     color: #7B8A92;
 }
 
