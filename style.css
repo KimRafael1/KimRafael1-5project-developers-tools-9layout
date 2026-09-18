@@ -41,7 +41,7 @@ body{
     
 }
 
-.imgcontainer{
+.img-container{
     position: relative;
     display: block;
     height: 100%;
@@ -208,16 +208,10 @@ input[type=email] {
     display: none;
 }
 
-.tooltip-text .bot {
-    position: absolute;
-    background-color: white;
-    color: #7B8A92;
-    width: 230px;
-    height: 65px;
-    padding: 7px;
-    box-shadow: 0 1px 4px black;
-    display: none;
+.tooltip-left .bot {
+    right: 0;
 }
+
 
 .tooltip-text:hover
  .bot {
